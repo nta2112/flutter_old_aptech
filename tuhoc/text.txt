@@ -1,0 +1,5 @@
+stateless widget khi extend phải override 
+lại hàm build và return lại nó ở chính hàm build
+
+stateful thì B1 overide lại hàm createState
+`            B2 tạo class mới extend từ class cũ (extend từ class mà đã overide lại hàm createstate ở trên )
